@@ -1,0 +1,38 @@
+{
+  "name": "SmartTransit - Real-Time Bus Tracking",
+  "short_name": "SmartTransit",
+  "description": "Track buses in real-time with live GPS updates and ETA predictions",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1E3A5F",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icons/bus-icon-72.png", "sizes": "72x72", "type": "image/png" },
+    { "src": "/icons/bus-icon-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "/icons/bus-icon-128.png", "sizes": "128x128", "type": "image/png" },
+    { "src": "/icons/bus-icon-144.png", "sizes": "144x144", "type": "image/png" },
+    { "src": "/icons/bus-icon-152.png", "sizes": "152x152", "type": "image/png" },
+    { "src": "/icons/bus-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/bus-icon-384.png", "sizes": "384x384", "type": "image/png" },
+    { "src": "/icons/bus-icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "categories": ["navigation", "travel", "utilities"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Track Buses",
+      "short_name": "Track",
+      "description": "View live bus locations",
+      "url": "/passenger",
+      "icons": [{ "src": "/icons/bus-icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Driver Console",
+      "short_name": "Driver",
+      "description": "Start GPS tracking as a driver",
+      "url": "/driver",
+      "icons": [{ "src": "/icons/bus-icon-96.png", "sizes": "96x96" }]
+    }
+  ]
+}
